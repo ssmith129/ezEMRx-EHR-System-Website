@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Base styles for improved readability and modern aesthetics */
+@layer base {
+  html {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    line-height: 1.6;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.6;
+  }
+
+  /* Ensure proper spacing for text with descenders */
+  input, textarea, button {
+    line-height: 1.5;
+  }
+
+  /* Fix truncation issues in form elements */
+  input[type="text"], 
+  input[type="email"], 
+  input[type="password"], 
+  textarea {
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+  }
+}
+
+/* Custom scrollbar styles */
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #d1d5db #f9fafb;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: #f9fafb;
+    border-radius: 2px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 2px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+  }
+  
+  /* Enhanced focus styles for accessibility */
+  .focus-visible {
+    outline: 2px solid #0066CC;
+    outline-offset: 2px;
+  }
+  
+  /* Smooth transitions for collapsible elements */
+  .transition-height {
+    transition: height 0.3s ease-in-out, opacity 0.2s ease-in-out;
+  }
+  
+  /* Improved shadow system */
+  .shadow-strong {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  /* Fix text truncation in containers */
+  .text-container {
+    min-height: calc(1em * 1.6 + 0.5rem);
+    padding-bottom: 0.25rem;
+  }
+
+  /* Ensure proper line spacing */
+  .line-height-relaxed {
+    line-height: 1.75;
+  }
+
+  /* Fix button text truncation */
+  button {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    line-height: 1.4;
+  }
+}
