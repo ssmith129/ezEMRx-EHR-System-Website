@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { NotificationProvider } from './components/NotificationSystem';
 import ErrorBoundary from './components/ErrorBoundary';
 import LandingPage from './components/LandingPage';
@@ -33,7 +33,6 @@ export const useAuth = () => {
 
 // Root Route Component - redirects based on auth status
 const RootRoute: React.FC = () => {
-  const navigate = useNavigate();
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
@@ -61,11 +60,7 @@ const RootRoute: React.FC = () => {
 
   // If authenticated, redirect to dashboard
   if (isAuthenticated) {
-    // Use useEffect to handle navigation after component mounts
-    useEffect(() => {
-      navigate('/app/dashboard', { replace: true });
-    }, [navigate]);
-    return null;
+    return <Navigate to="/app/dashboard" replace />;
   }
 
   // If not authenticated, show landing page
