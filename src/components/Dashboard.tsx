@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAlerts, AlertSystem, AlertTemplates } from './AlertSystem';
 import { FloatingActionButton } from './MicroInteractions';
 import { useNotifications } from './NotificationSystem';
