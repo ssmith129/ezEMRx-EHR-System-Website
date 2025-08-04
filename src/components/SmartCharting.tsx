@@ -328,14 +328,14 @@ export default function SmartCharting() {
                 onClick={() => setShowAIPanel(!showAIPanel)}
                 icon={<Eye className="h-4 w-4" />}
               >
-                {showAIPanel ? 'Hide AI Assistant' : 'Show AI Assistant'}
+                AI Assistant
               </InteractiveButton>
               <InteractiveButton
                 variant="secondary"
                 onClick={() => setShowComplianceAudit(!showComplianceAudit)}
                 icon={<CheckCircle className="h-4 w-4" />}
               >
-                Check Compliance
+                Compliance Check
               </InteractiveButton>
             </div>
 
@@ -400,4 +400,6 @@ export default function SmartCharting() {
       />
     </div>
   );
+}
+  )
 }
