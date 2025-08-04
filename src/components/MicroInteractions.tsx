@@ -22,7 +22,6 @@ export const AnimatedButton: React.FC<AnimatedButtonProps> = ({
   icon,
   animation = 'ripple'
 }) => {
-  const navigate = useNavigate();
   const [isLoading, setIsLoading] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [ripples, setRipples] = useState<Array<{ x: number; y: number; id: number }>>([]);
