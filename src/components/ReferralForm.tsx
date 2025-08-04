@@ -258,7 +258,7 @@ export default function ReferralForm() {
     <div className="p-6 max-w-6xl mx-auto">
       {/* Header */}
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900">AI-Powered Referrals</h1>
+        <h1 className="text-3xl font-bold text-gray-900">Referrals</h1>
         <p className="text-gray-600 mt-2">AI finds the best specialists for Sofia Martinez. Get recommendations based on her clinical needs and your location.</p>
       </div>
 
