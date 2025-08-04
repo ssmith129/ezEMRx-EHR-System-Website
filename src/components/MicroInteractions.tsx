@@ -20,6 +20,7 @@ export const AnimatedButton: React.FC<AnimatedButtonProps> = ({
   className = '',
   disabled = false,
   icon,
+  const navigate = useNavigate();
   animation = 'ripple'
 }) => {
   const [isLoading, setIsLoading] = useState(false);
