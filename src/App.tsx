@@ -1,16 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { NotificationProvider } from './components/NotificationSystem';
+import { NotificationProvider } from './shared/components/NotificationSystem';
 import LandingPage from './components/LandingPage';
-import Dashboard from './components/Dashboard';
-import SmartCharting from './components/SmartCharting';
+import Dashboard from './pages/Dashboard';
+import SmartCharting from './pages/SmartCharting';
 import ReferralForm from './components/ReferralForm';
 import CaseNotes from './components/CaseNotes';
 import PatientChart from './components/PatientChart';
 import ReportsAnalytics from './components/ReportsAnalytics';
 import Settings from './components/Settings';
 import MessageCenter from './components/MessageCenter';
-import Layout from './components/Layout';
+import MainLayout from './layouts/MainLayout';
 
 // Authentication context for managing login state
 interface AuthContextType {
@@ -157,7 +157,7 @@ function App() {
               {/* Protected App Routes - Wrapped in Layout */}
               <Route path="/app/*" element={
                 <ProtectedRoute>
-                  <Layout>
+                  <MainLayout>
                     <Routes>
                       <Route path="dashboard" element={<Dashboard />} />
                       <Route path="charting" element={<SmartCharting />} />
@@ -172,7 +172,7 @@ function App() {
                      <Route path="appointments" element={<div className="p-6"><h1 className="text-2xl font-bold">Appointments</h1><p>Appointment scheduling coming soon...</p></div>} />
                       <Route path="*" element={<Navigate to="/app/dashboard" replace />} />
                     </Routes>
-                  </Layout>
+                  </MainLayout>
                 </ProtectedRoute>
               } />
               
