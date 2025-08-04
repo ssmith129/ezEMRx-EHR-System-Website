@@ -34,6 +34,7 @@ import { useAuth } from '../App';
 
 export default function LandingPage() {
   const auth = useAuth();
+  const navigate = useNavigate();
   const [showPassword, setShowPassword] = useState(false);
   const [isLoginMode, setIsLoginMode] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
