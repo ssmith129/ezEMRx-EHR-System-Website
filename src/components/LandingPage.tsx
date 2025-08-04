@@ -516,10 +516,10 @@ export default function LandingPage() {
         <div className="px-6 max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Trusted by Healthcare Heroes
+              Real Stories from Healthcare Teams
             </h2>
             <p className="text-xl text-gray-600">
-              See what healthcare professionals are saying about ezEMRx
+              Hear how ezEMRx helps clinics work smarter and serve patients better
             </p>
           </div>
 

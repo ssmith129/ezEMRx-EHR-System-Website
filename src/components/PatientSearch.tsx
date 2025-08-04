@@ -135,7 +135,7 @@ export default function PatientSearch({ onSelectPatient, onClose }: PatientSearc
         <div className="flex items-center justify-between p-6 border-b border-gray-200">
           <div>
             <h2 className="text-xl font-semibold text-gray-900">Patient Search</h2>
-            <p className="text-sm text-gray-600">Find and select a patient to view their records</p>
+            <p className="text-sm text-gray-600">Search for any patient to view their health records and schedule visits</p>
           </div>
           <InteractiveButton
             variant="ghost"

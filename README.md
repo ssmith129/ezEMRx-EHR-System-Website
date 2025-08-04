@@ -1,16 +1,16 @@
 # ezEMRx - Electronic Health Record System
 
-A modern, AI-enhanced Electronic Health Record system designed for public health clinics, featuring WIC nutrition assessments, immunization tracking, and comprehensive patient management.
+A modern Electronic Health Record system powered by AI. Built for public health clinics and WIC programs. Save time on documentation while improving patient care and compliance.
 
 ## Features
 
-- **AI-Powered Smart Charting** - Intelligent form filling with confidence indicators
-- **Advanced Patient Search** - Quick patient lookup with filtering capabilities
-- **Referral Management** - AI-suggested specialist referrals with provider matching
-- **Compliance Auditing** - Real-time compliance checking with export capabilities
-- **Case Notes Collaboration** - Threaded comments with approval workflows
-- **Responsive Design** - Mobile-first design that works across all devices
-- **Accessibility Compliant** - WCAG AA compliant with full keyboard navigation
+- **Smart Documentation** - AI helps you complete charts 60% faster
+- **Quick Patient Search** - Find any patient in seconds with smart filters
+- **Intelligent Referrals** - Get AI suggestions for the right specialists
+- **Automatic Compliance** - Real-time checking ensures you never miss requirements
+- **Team Collaboration** - Secure notes and comments between staff
+- **Works Everywhere** - Full mobile support for on-the-go access
+- **Fully Accessible** - Built for all users with comprehensive keyboard support
 
 ## Technology Stack
 

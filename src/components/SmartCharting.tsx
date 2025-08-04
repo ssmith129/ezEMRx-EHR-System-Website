@@ -365,7 +365,7 @@ export default function SmartCharting() {
               </div>
             </div>
           </div>
-        </div>
+        <p className="text-gray-600 mt-2">AI helps you document Sofia Martinez's WIC visit faster and more accurately.</p>
       </div>
 
       {/* AI Panel */}
