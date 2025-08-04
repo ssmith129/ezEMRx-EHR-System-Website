@@ -172,8 +172,9 @@ export default function AIPanel({ onClose }: AIPanelProps) {
                       <div className="flex items-center justify-between">
                         <p className="text-xs text-gray-500">Source: {insight.source}</p>
                         <button className="text-xs text-primary-600 hover:text-primary-700 font-medium flex items-center">
-                          onClick={() => handleInsightClick(insight)}
+                          <span onClick={() => handleInsightClick(insight)}>
                           Details <ChevronRight className="h-3 w-3 ml-1" />
+                          </span>
                         </button>
                       </div>
                     </div>

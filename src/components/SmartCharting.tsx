@@ -27,6 +27,7 @@ import ActionPanel from './ActionPanel';
 export default function SmartCharting() {
   const [showAIPanel, setShowAIPanel] = useState(true);
   const [showComplianceAudit, setShowComplianceAudit] = useState(false);
+  const [showAppointmentScheduler, setShowAppointmentScheduler] = useState(false);
   const [isAutoSaving, setIsAutoSaving] = useState(false);
   const [lastSaved, setLastSaved] = useState<Date>(new Date());
   const { addNotification } = useNotifications();

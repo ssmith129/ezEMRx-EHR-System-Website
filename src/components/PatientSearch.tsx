@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useNotifications } from './NotificationSystem';
 import { 
   Search, 
@@ -24,6 +25,7 @@ interface PatientSearchProps {
 }
 
 export default function PatientSearch({ onSelectPatient, onClose }: PatientSearchProps) {
+  const navigate = useNavigate();
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedFilters, setSelectedFilters] = useState<string[]>([]);
   const [showFilters, setShowFilters] = useState(false);
@@ -104,8 +106,9 @@ export default function PatientSearch({ onSelectPatient, onClose }: PatientSearc
 
   const handleSelectPatient = (patient: any) => {
     onSelectPatient(patient);
-   // Navigate to patient chart using React Router
-   window.location.href = `/app/patient/${patient.id}`;
+    // Navigate to patient chart using React Router
+    navigate(`/app/patient/${patient.id}`);
+    onClose(); // Close the search modal
   };
 
   const handleFilterToggle = (filter: string) => {

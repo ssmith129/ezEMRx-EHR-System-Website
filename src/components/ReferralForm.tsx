@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useFormValidation, ValidationSchemas } from './FormValidation';
 import { useNotifications } from './NotificationSystem';
 import { AnimatedButton } from './MicroInteractions';
 import { 
@@ -19,12 +20,23 @@ import InteractiveButton from './InteractiveButton';
 import ResponsiveCard from './ResponsiveCard';
 
 export default function ReferralForm() {
+  const {
+    values: formValues,
+    errors: formErrors,
+    setValue,
+    setFieldTouched,
+    validateAll,
+    resetForm
+  } = useFormValidation(ValidationSchemas.referral, {
+    reason: '',
+    priority: 'Routine',
+    provider: ''
+  });
+
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedSpecialty, setSelectedSpecialty] = useState('');
   const [selectedProvider, setSelectedProvider] = useState<number | null>(null);
   const [showAISuggestions, setShowAISuggestions] = useState(true);
-  const [referralReason, setReferralReason] = useState('');
-  const [priorityLevel, setPriorityLevel] = useState('Routine');
   const [isCreatingReferral, setIsCreatingReferral] = useState(false);
   const [showReferralSuccess, setShowReferralSuccess] = useState(false);
   const [createdReferral, setCreatedReferral] = useState<any>(null);
@@ -119,7 +131,9 @@ export default function ReferralForm() {
   };
 
   const handleCreateReferral = async () => {
-    if (!selectedProvider || !referralReason.trim()) return;
+    if (!selectedProvider || !validateAll()) {
+      return;
+    }
     
     setIsCreatingReferral(true);
     try {
@@ -130,8 +144,8 @@ export default function ReferralForm() {
         id: Date.now(),
         patient: 'Sofia Martinez',
         provider: [...aiSuggestions, ...searchResults].find(p => p.id === selectedProvider),
-        reason: referralReason,
-        priority: priorityLevel,
+        reason: formValues.reason,
+        priority: formValues.priority,
         status: 'pending',
         createdDate: new Date().toISOString().split('T')[0]
       };
@@ -141,8 +155,7 @@ export default function ReferralForm() {
       
       // Reset form after showing success
       setSelectedProvider(null);
-      setReferralReason('');
-      setPriorityLevel('Routine');
+      resetForm();
     } catch (error) {
       console.error('Failed to create referral:', error);
     } finally {
@@ -351,19 +364,23 @@ export default function ReferralForm() {
               <InteractiveInput
                 label="Reason for Referral"
                 type="textarea"
-                value={referralReason}
-                onChange={setReferralReason}
+                value={formValues.reason}
+                onChange={(value) => setValue('reason', value)}
+                error={formErrors.reason}
                 placeholder="Enter clinical reason for referral..."
                 required
                 rows={4}
+                onBlur={() => setFieldTouched('reason')}
               />
 
               <InteractiveInput
                 label="Priority Level"
                 type="select"
-                value={priorityLevel}
-                onChange={setPriorityLevel}
+                value={formValues.priority}
+                onChange={(value) => setValue('priority', value)}
+                error={formErrors.priority}
                 options={priorityOptions}
+                onBlur={() => setFieldTouched('priority')}
               />
 
               <div className="pt-4 border-t border-gray-200">
@@ -371,7 +388,7 @@ export default function ReferralForm() {
                   variant="primary"
                   fullWidth
                   onClick={handleCreateReferral}
-                  disabled={!referralReason.trim()}
+                  disabled={!formValues.reason.trim() || !selectedProvider}
                   animation="pulse"
                 >
                   {isCreatingReferral ? 'Creating Referral...' : 'Create Referral'}
