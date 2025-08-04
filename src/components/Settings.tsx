@@ -429,7 +429,7 @@ export default function Settings() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-gray-900">Settings</h1>
-        <p className="text-gray-600 mt-2">Manage your account, preferences, and system configuration</p>
+        <p className="text-gray-600 mt-2">Customize ezEMRx to work exactly how you need it</p>
       </div>
 
       <div className="flex flex-col lg:flex-row gap-6">

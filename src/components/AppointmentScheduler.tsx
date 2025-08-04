@@ -306,10 +306,10 @@ export default function AppointmentScheduler({ patient, onClose, onSchedule }: A
               {!selectedDate || !selectedTime || !appointmentType || !provider ? (
                 <div className="flex items-center space-x-1">
                   <AlertCircle className="h-4 w-4 text-yellow-500" />
-                  <span>Please complete all required fields</span>
+                  <span>Fill in the highlighted fields above to continue</span>
                 </div>
               ) : (
-                <span>Ready to schedule appointment</span>
+                <span>✓ Ready to book this appointment</span>
               )}
             </div>
             <div className="flex space-x-3">
@@ -322,7 +322,7 @@ export default function AppointmentScheduler({ patient, onClose, onSchedule }: A
                 disabled={!selectedDate || !selectedTime || !appointmentType || !provider}
                 animation="glow"
               >
-                Schedule Appointment
+                Book This Appointment
               </AnimatedButton>
             </div>
           </div>

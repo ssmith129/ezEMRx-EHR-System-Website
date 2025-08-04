@@ -91,7 +91,7 @@ export default class ErrorBoundary extends Component<Props, State> {
                 icon={<RefreshCw className="h-4 w-4" />}
                 fullWidth
               >
-                Try Again
+                Try That Again
               </InteractiveButton>
               <InteractiveButton
                 variant="primary"
@@ -99,7 +99,7 @@ export default class ErrorBoundary extends Component<Props, State> {
                 icon={<Home className="h-4 w-4" />}
                 fullWidth
               >
-                Go Home
+                Back to Dashboard
               </InteractiveButton>
             </div>
           </div>

@@ -177,17 +177,17 @@ export default function SmartCharting() {
           {/* Patient Header */}
           <ResponsiveCard
             title={patientInfo.name}
-            subtitle={`MRN: ${patientInfo.mrn}`}
-            className="mb-6"
+          title: 'Visit Complete! 🎉',
+          message: 'Sofia\'s visit is fully documented and ready for review.',
             actions={
               <div className="flex items-center space-x-2 text-sm text-gray-500">
                 <div className="flex items-center">
-                  <Calendar className="h-4 w-4 mr-1" />
+              label: 'See Visit Summary',
                   {patientInfo.visitDate}
                 </div>
                 <div className="flex items-center">
                   <Clock className="h-4 w-4 mr-1" />
-                  {patientInfo.provider}
+              label: 'Book Next Appointment',
                 </div>
               </div>
             }
@@ -328,14 +328,14 @@ export default function SmartCharting() {
                 onClick={() => setShowAIPanel(!showAIPanel)}
                 icon={<Eye className="h-4 w-4" />}
               >
-                AI Assistant
+                {showAIPanel ? 'Hide AI Assistant' : 'Show AI Assistant'}
               </InteractiveButton>
               <InteractiveButton
                 variant="secondary"
                 onClick={() => setShowComplianceAudit(!showComplianceAudit)}
                 icon={<CheckCircle className="h-4 w-4" />}
               >
-                Compliance Check
+                Check Compliance
               </InteractiveButton>
             </div>
 
@@ -362,7 +362,7 @@ export default function SmartCharting() {
                 icon={<CheckCircle className="h-4 w-4" />}
                 animation="glow"
               >
-                Complete Visit
+                Complete & Save Visit
               </AnimatedButton>
               </div>
             </div>

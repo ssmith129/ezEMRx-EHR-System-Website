@@ -187,6 +187,7 @@ export default function InteractiveInput({
               {...commonProps}
               type="text"
               className={`${commonProps.className} pl-10`}
+              placeholder={placeholder || "Type to search..."}
               onFocus={() => {
                 setIsFocused(true);
                 setIsDropdownOpen(true);
@@ -208,7 +209,7 @@ export default function InteractiveInput({
               className={`${getInputClasses()} text-left flex items-center justify-between`}
             >
               <span className={value ? 'text-gray-900' : 'text-gray-400'}>
-                {value || placeholder}
+                {value || placeholder || "Choose an option..."}
               </span>
               <ChevronDown className={`h-4 w-4 text-gray-400 transition-transform duration-200 ${
                 isDropdownOpen ? 'rotate-180' : ''
@@ -216,13 +217,14 @@ export default function InteractiveInput({
             </button>
             
             {isDropdownOpen && (
-              <div className="absolute z-10 w-full mt-1 bg-white border border-gray-300 rounded-lg shadow-lg max-h-60 overflow-auto">
+                    {aiSuggestion.confidence === 'high' ? 'Highly confident' : 
+                     aiSuggestion.confidence === 'medium' ? 'Moderately confident' : 'Low confidence'} AI suggestion
                 {filteredOptions.map((option, index) => (
                   <button
                     key={index}
                     type="button"
                     onClick={() => handleOptionSelect(option)}
-                    className="w-full px-4 py-3 text-left text-sm hover:bg-gray-50 focus:bg-gray-50 focus:outline-none first:rounded-t-lg last:rounded-b-lg"
+                    title={`How we know: ${aiSuggestion.source}`}
                   >
                     {option}
                   </button>
@@ -321,24 +323,24 @@ export default function InteractiveInput({
           <div className="flex items-start space-x-2">
             <Sparkles className="h-4 w-4 text-blue-600 flex-shrink-0 mt-0.5" />
             <div className="flex-1">
-              <p className="text-sm text-blue-800 font-medium">AI Suggestion:</p>
+              <p className="text-sm text-blue-800 font-medium">AI can help with this:</p>
               <p className="text-sm text-blue-700 mb-2">{aiSuggestion.value}</p>
-              <p className="text-xs text-blue-600">{aiSuggestion.source}</p>
+              <p className="text-xs text-blue-600">Based on: {aiSuggestion.source}</p>
             </div>
             <div className="flex space-x-1">
               <button
                 type="button"
                 onClick={handleAcceptSuggestion}
-                className="text-xs bg-blue-600 text-white px-2 py-1 rounded hover:bg-blue-700 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="text-xs bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500"
               >
-                Accept
+                Use This
               </button>
               <button
                 type="button"
                 onClick={handleRejectSuggestion}
-                className="text-xs text-blue-600 hover:text-blue-700 px-2 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded"
+                className="text-xs text-blue-600 hover:text-blue-700 px-3 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded"
               >
-                Override
+                I'll Type My Own
               </button>
             </div>
           </div>
@@ -357,7 +359,7 @@ export default function InteractiveInput({
       {success && !error && (
         <div className="flex items-center text-sm text-green-600 animate-in slide-in-from-top-1 duration-200">
           <Check className="h-4 w-4 mr-1 flex-shrink-0" />
-          Field validated successfully
+          Looks good!
         </div>
       )}
     </div>

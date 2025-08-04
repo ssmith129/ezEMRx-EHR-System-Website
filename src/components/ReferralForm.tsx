@@ -367,7 +367,7 @@ export default function ReferralForm() {
                 value={formValues.reason}
                 onChange={(value) => setValue('reason', value)}
                 error={formErrors.reason}
-                placeholder="Enter clinical reason for referral..."
+                placeholder="Explain why this patient needs specialist care (helps the specialist prepare)..."
                 required
                 rows={4}
                 onBlur={() => setFieldTouched('reason')}

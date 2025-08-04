@@ -124,8 +124,8 @@ export default function InteractiveButton({
         if (variant === 'primary' && !loading) {
           addNotification({
             type: 'success',
-            title: 'Action Completed',
-            message: 'Your action was completed successfully.',
+            title: 'Done!',
+            message: 'Your action completed successfully.',
             duration: 2000
           });
         }
@@ -133,8 +133,8 @@ export default function InteractiveButton({
         console.error('Button click error:', error);
         addNotification({
           type: 'error',
-          title: 'Action Failed',
-          message: 'There was an error completing your action. Please try again.',
+          title: 'Something went wrong',
+          message: 'We couldn\'t complete that action. Please try again in a moment.',
           duration: 4000
         });
       } finally {

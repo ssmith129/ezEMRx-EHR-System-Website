@@ -116,23 +116,23 @@ export const STORAGE_KEYS = {
 
 // Error Messages
 export const ERROR_MESSAGES = {
-  required: 'This field is required',
-  email: 'Please enter a valid email address',
-  password: 'Password must be at least 8 characters',
-  phone: 'Please enter a valid phone number',
-  mrn: 'Please enter a valid MRN (e.g., WIC-123456)',
-  network: 'Network error. Please check your connection.',
-  server: 'Server error. Please try again later.',
-  unauthorized: 'You are not authorized to perform this action.',
-  notFound: 'The requested resource was not found.'
+  required: 'We need this information to continue',
+  email: 'Please check your email format (example: name@clinic.org)',
+  password: 'Choose a password with at least 8 characters for security',
+  phone: 'Enter your phone as (555) 123-4567',
+  mrn: 'Enter the medical record number like WIC-123456',
+  network: 'Connection issue - please check your internet and try again',
+  server: 'Something went wrong on our end. Give us a moment and try again',
+  unauthorized: 'You don\'t have permission for this action. Contact your supervisor if needed',
+  notFound: 'We couldn\'t find what you\'re looking for. It may have been moved or deleted'
 } as const;
 
 // Success Messages
 export const SUCCESS_MESSAGES = {
-  saved: 'Changes saved successfully',
-  created: 'Record created successfully',
-  updated: 'Record updated successfully',
-  deleted: 'Record deleted successfully',
-  scheduled: 'Appointment scheduled successfully',
-  referred: 'Referral created successfully'
+  saved: 'All set! Your changes have been saved',
+  created: 'Great! Your new record is ready to use',
+  updated: 'Perfect! We\'ve updated the record with your changes',
+  deleted: 'Done! The record has been removed from the system',
+  scheduled: 'Appointment booked! The patient will receive a confirmation',
+  referred: 'Referral sent! The specialist will receive the request within 24 hours'
 } as const;

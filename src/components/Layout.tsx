@@ -358,7 +358,7 @@ export default function Layout({ children }: LayoutProps) {
               className="w-full flex items-center space-x-3 px-4 py-3 text-sm text-gray-600 hover:text-gray-900 hover:bg-white rounded-xl transition-all duration-200 group hover:shadow-sm"
             >
               <Search className="h-4 w-4 group-hover:text-primary-600 transition-colors" />
-              <span>Search patients...</span>
+              <span>Find a patient...</span>
             </button>
           </div>
 
