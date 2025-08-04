@@ -266,7 +266,8 @@ export default function Layout({ children }: LayoutProps) {
       
       // Redirect to landing page (sign-in)
       // Using navigate with replace to prevent going back to authenticated pages
-      navigate('/', { replace: true });
+      // Force a full page reload to ensure clean state
+      window.location.href = '/';
       
     } catch (error) {
       console.error('Sign-out error:', error);

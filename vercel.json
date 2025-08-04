@@ -8,12 +8,16 @@
   "devCommand": "npm run dev",
   "routes": [
     {
-      "src": "/app/(.*)",
+      "src": "/app/(.*)", 
       "dest": "/index.html"
     },
     {
-      "src": "/(.*)",
+      "src": "/((?!api).*)",
       "dest": "/index.html"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
     }
   ],
   "headers": [

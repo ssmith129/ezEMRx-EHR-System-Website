@@ -102,6 +102,19 @@ const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) =
   return isAuthenticated ? <>{children}</> : <Navigate to="/" replace />;
 };
 
+// Create a wrapper component to provide navigate context
+const RootRouteWrapper: React.FC = () => {
+  return (
+    <Router>
+      <RootRoute />
+    </Router>
+  );
+};
+
+const ProtectedRouteWrapper: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  return <ProtectedRoute>{children}</ProtectedRoute>;
+};
+
 // Authentication Provider Component
 const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [isAuthenticated, setIsAuthenticated] = useState(false);

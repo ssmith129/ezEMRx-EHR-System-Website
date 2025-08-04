@@ -101,8 +101,8 @@ export default function LandingPage() {
     
     if (success) {
       // Redirect to dashboard immediately
-      // Use React Router navigation instead of window.location
-      window.location.replace('/app/dashboard');
+      // Use React Router navigation for better SPA experience
+      navigate('/app/dashboard', { replace: true });
       return;
     }
     
