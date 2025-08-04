@@ -101,7 +101,8 @@ export default function LandingPage() {
     
     if (success) {
       // Redirect to dashboard immediately
-      window.location.href = '/app/dashboard';
+      // Use React Router navigation instead of window.location
+      window.location.replace('/app/dashboard');
       return;
     }
     
