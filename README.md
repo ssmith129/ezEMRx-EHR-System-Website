@@ -93,7 +93,42 @@ src/
 npm run build
 ```
 
-The built files will be in the `dist/` directory.
+The built files will be in the `dist/` directory. This application is optimized for deployment on Vercel.
+
+### Deploying to Vercel
+
+1. **Connect Repository to Vercel**
+   - Go to [Vercel Dashboard](https://vercel.com/dashboard)
+   - Click "New Project" and import your repository
+   - Vercel will automatically detect the framework and configure build settings
+
+2. **Environment Variables**
+   - In Vercel dashboard, go to Project Settings > Environment Variables
+   - Add any required environment variables (see `.env.example`)
+   - Common variables for production:
+     ```
+     VITE_APP_NAME=ezEMRx
+     VITE_ENVIRONMENT=production
+     VITE_FEATURE_AI_SUGGESTIONS=true
+     ```
+
+3. **Automatic Deployment**
+   - Vercel will automatically deploy on every push to main branch
+   - Preview deployments are created for pull requests
+
+4. **Custom Domain (Optional)**
+   - Add your custom domain in Vercel dashboard
+   - Configure DNS settings as instructed
+
+### Manual Deployment via Vercel CLI
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy to production
+vercel --prod
+```
 
 ## Usage
 

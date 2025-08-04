@@ -5,7 +5,7 @@ export const APP_VERSION = '1.0.0';
 export const APP_DESCRIPTION = 'AI-enhanced Electronic Health Record system for public health clinics';
 
 // API Configuration
-export const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+export const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
 export const API_TIMEOUT = 10000; // 10 seconds
 
 // Design System Constants
