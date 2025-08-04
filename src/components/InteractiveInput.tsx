@@ -217,14 +217,13 @@ export default function InteractiveInput({
             </button>
             
             {isDropdownOpen && (
-                    {aiSuggestion.confidence === 'high' ? 'Highly confident' : 
-                     aiSuggestion.confidence === 'medium' ? 'Moderately confident' : 'Low confidence'} AI suggestion
+              <div className="absolute z-10 w-full mt-1 bg-white border border-gray-300 rounded-lg shadow-lg max-h-60 overflow-auto">
                 {filteredOptions.map((option, index) => (
                   <button
                     key={index}
                     type="button"
                     onClick={() => handleOptionSelect(option)}
-                    title={`How we know: ${aiSuggestion.source}`}
+                    className="w-full px-4 py-3 text-left text-sm hover:bg-gray-50 focus:bg-gray-50 focus:outline-none first:rounded-t-lg last:rounded-b-lg"
                   >
                     {option}
                   </button>

@@ -177,17 +177,15 @@ export default function SmartCharting() {
           {/* Patient Header */}
           <ResponsiveCard
             title={patientInfo.name}
-          title: 'Visit Complete! 🎉',
-          message: 'Sofia\'s visit is fully documented and ready for review.',
             actions={
               <div className="flex items-center space-x-2 text-sm text-gray-500">
                 <div className="flex items-center">
-              label: 'See Visit Summary',
+                  <Calendar className="h-4 w-4 mr-1" />
                   {patientInfo.visitDate}
                 </div>
                 <div className="flex items-center">
                   <Clock className="h-4 w-4 mr-1" />
-              label: 'Book Next Appointment',
+                  {patientInfo.provider}
                 </div>
               </div>
             }
