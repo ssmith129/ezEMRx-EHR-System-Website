@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { useAlerts, AlertSystem, AlertTemplates } from '../features/alerts/AlertSystem';
-import { FloatingActionButton } from '../shared/components/MicroInteractions';
-import { useNotifications } from '../shared/components/NotificationSystem';
-import { PatientFlowChart, ComplianceChart, ActivityMetricsChart } from '../shared/components/ChartComponents';
-import PatientSearch from '../features/patients/PatientSearch';
-import AppointmentScheduler from '../features/appointments/AppointmentScheduler';
+import { useAlerts, AlertSystem, AlertTemplates } from '../components/AlertSystem';
+import { FloatingActionButton } from '../components/MicroInteractions';
+import { useNotifications } from '../components/NotificationSystem';
+import { PatientFlowChart, ComplianceChart, ActivityMetricsChart } from '../components/ChartComponents';
+import PatientSearch from '../components/PatientSearch';
+import AppointmentScheduler from '../components/AppointmentScheduler';
 import { 
   Users, 
   Calendar, 

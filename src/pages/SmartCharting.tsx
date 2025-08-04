@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { useNotifications } from '../shared/components/NotificationSystem';
-import { AnimatedButton, FloatingActionButton } from '../shared/components/MicroInteractions';
+import { useNotifications } from '../components/NotificationSystem';
+import { AnimatedButton, FloatingActionButton } from '../components/MicroInteractions';
 import { 
   User, 
   Calendar, 
@@ -17,12 +17,12 @@ import {
   Download,
   Share2
 } from 'lucide-react';
-import AIPanel from '../features/ai/AIPanel';
-import ComplianceAudit from '../features/compliance/ComplianceAudit';
-import InteractiveInput from '../shared/components/InteractiveInput';
-import InteractiveButton from '../shared/components/InteractiveButton';
-import ResponsiveCard from '../shared/components/ResponsiveCard';
-import ActionPanel from '../shared/components/ActionPanel';
+import AIPanel from '../components/AIPanel';
+import ComplianceAudit from '../components/ComplianceAudit';
+import InteractiveInput from '../components/InteractiveInput';
+import InteractiveButton from '../components/InteractiveButton';
+import ResponsiveCard from '../components/ResponsiveCard';
+import ActionPanel from '../components/ActionPanel';
 
 export default function SmartCharting() {
   const [showAIPanel, setShowAIPanel] = useState(true);

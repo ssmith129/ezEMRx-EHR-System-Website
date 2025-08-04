@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { NotificationProvider } from './shared/components/NotificationSystem';
+import { NotificationProvider } from './components/NotificationSystem';
 import LandingPage from './components/LandingPage';
 import Dashboard from './pages/Dashboard';
 import SmartCharting from './pages/SmartCharting';
@@ -10,7 +10,7 @@ import PatientChart from './components/PatientChart';
 import ReportsAnalytics from './components/ReportsAnalytics';
 import Settings from './components/Settings';
 import MessageCenter from './components/MessageCenter';
-import MainLayout from './layouts/MainLayout';
+import MainLayout from './components/Layout';
 
 // Authentication context for managing login state
 interface AuthContextType {

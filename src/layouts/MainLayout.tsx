@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../App';
-import { useNotifications } from '../shared/components/NotificationSystem';
-import PatientSearch from '../features/patients/PatientSearch';
+import { useNotifications } from '../components/NotificationSystem';
+import PatientSearch from '../components/PatientSearch';
 import { 
   Home, 
   FileText, 
