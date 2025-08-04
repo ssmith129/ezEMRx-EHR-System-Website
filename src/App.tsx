@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { NotificationProvider } from './components/NotificationSystem';
+import { NotificationProvider } from './shared/components/NotificationSystem';
 import LandingPage from './components/LandingPage';
 import Dashboard from './pages/Dashboard';
 import SmartCharting from './pages/SmartCharting';

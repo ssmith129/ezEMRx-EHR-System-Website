@@ -18,7 +18,7 @@ import {
   TrendingUp,
   Eye
 } from 'lucide-react';
-import ResponsiveCard from './ResponsiveCard';
+import ResponsiveCard from '../shared/components/ResponsiveCard';
 import InteractiveButton from './InteractiveButton';
 import InteractiveInput from './InteractiveInput';
 import { GrowthChart } from './ChartComponents';

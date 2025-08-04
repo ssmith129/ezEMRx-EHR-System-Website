@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useAlerts, AlertSystem, AlertTemplates } from '../components/AlertSystem';
-import { FloatingActionButton } from '../components/MicroInteractions';
+import { FloatingActionButton } from '../shared/components/MicroInteractions';
 import { useNotifications } from '../components/NotificationSystem';
 import { PatientFlowChart, ComplianceChart, ActivityMetricsChart } from '../components/ChartComponents';
 import PatientSearch from '../components/PatientSearch';
