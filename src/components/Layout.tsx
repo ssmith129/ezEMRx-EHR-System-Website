@@ -275,17 +275,17 @@ export default function Layout({ children }: LayoutProps) {
       // Handle sign-out errors gracefully
       addNotification({
         type: 'error',
-        title: 'Sign-Out Error',
-        message: 'There was an issue signing you out. Please try again.',
+        title: 'Trouble signing out',
+        message: 'We had trouble ending your session. Please try again.',
         persistent: true,
         actions: [
           {
-            label: 'Retry',
+            label: 'Try Again',
             onClick: () => handleSignOut(),
             variant: 'primary'
           },
           {
-            label: 'Force Logout',
+            label: 'Force Sign Out',
             onClick: () => {
               // Force logout in case of persistent errors
               if (auth?.logout) auth.logout();
@@ -358,7 +358,7 @@ export default function Layout({ children }: LayoutProps) {
               className="w-full flex items-center space-x-3 px-4 py-3 text-sm text-gray-600 hover:text-gray-900 hover:bg-white rounded-xl transition-all duration-200 group hover:shadow-sm"
             >
               <Search className="h-4 w-4 group-hover:text-primary-600 transition-colors" />
-              <span>Find a patient...</span>
+              <span>Search patients...</span>
             </button>
           </div>
 

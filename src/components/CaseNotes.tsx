@@ -327,7 +327,7 @@ export default function CaseNotes() {
           <div className="space-y-4">
             <textarea
               className="w-full h-32 px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 resize-none"
-              placeholder="Enter your clinical note..."
+              placeholder="Document your clinical observations, assessment, and plan..."
               value={newNoteContent}
               onChange={(e) => setNewNoteContent(e.target.value)}
             />

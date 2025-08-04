@@ -330,7 +330,7 @@ export default function LandingPage() {
                   {isLoginMode ? (
                     <div className="space-y-4">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">Work Email</label>
+                        <label className="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
                         <div className="relative">
                           <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
                           <input
@@ -338,7 +338,7 @@ export default function LandingPage() {
                             value={formData.email}
                             onChange={(e) => setFormData({...formData, email: e.target.value})}
                             className="w-full pl-10 pr-4 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors leading-relaxed"
-                            placeholder="your.name@clinic.org"
+                            placeholder="sarah.chen@clinic.org"
                           />
                         </div>
                       </div>
@@ -352,7 +352,7 @@ export default function LandingPage() {
                             value={formData.password}
                             onChange={(e) => setFormData({...formData, password: e.target.value})}
                             className="w-full pl-10 pr-12 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors leading-relaxed"
-                            placeholder="••••••••"
+                            placeholder="Enter your password"
                           />
                           <button
                             type="button"
